@@ -1329,6 +1329,12 @@ a { color: var(--azul); }
   margin: 0;
 }
 
+.toast-autor__destacado {
+  color: #2563eb;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
 .toast-autor__mensaje strong {
   color: var(--carbon);
   font-weight: 700;

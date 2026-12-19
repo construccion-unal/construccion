@@ -240,6 +240,7 @@ a { color: var(--azul); }
   color: var(--arena-lino);
   font-weight: 500;
   opacity: 0.88;
+  white-space: nowrap;
 }
 
 /* Botón menú móvil (tipo cajetín técnico) */
@@ -346,7 +347,7 @@ a { color: var(--azul); }
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
+  padding: 8px 14px;
   border-radius: 999px;
   text-decoration: none;
   color: rgba(245, 241, 232, 0.88);
@@ -377,55 +378,6 @@ a { color: var(--azul); }
 
 .nav__enlace.is-pulsando {
   transform: scale(0.95);
-}
-
-/* Elementos internos */
-.nav__numero {
-  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 10px;
-  font-weight: 700;
-  color: var(--arena-lino);
-  opacity: 0.65;
-  letter-spacing: 0;
-}
-
-.nav__enlace[aria-current="page"] .nav__numero,
-.nav__enlace:hover .nav__numero {
-  opacity: 0.95;
-  color: #ffffff;
-}
-
-.nav__icono {
-  width: 16px;
-  height: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: inherit;
-  flex-shrink: 0;
-}
-
-.nav__icono svg {
-  width: 16px;
-  height: 16px;
-}
-
-.nav__badge {
-  font-family: var(--letra-universidad);
-  font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .08em;
-  padding: 1.5px 6px;
-  border-radius: 999px;
-  background: rgba(228, 220, 199, 0.18);
-  border: 1px solid rgba(228, 220, 199, 0.3);
-  color: var(--arena-lino);
-}
-
-.nav__enlace[aria-current="page"] .nav__badge {
-  background: rgba(255, 255, 255, 0.22);
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.4);
 }
 
 /* Nivel de burbuja micro en cada enlace */
@@ -1430,16 +1382,9 @@ a { color: var(--azul); }
   .barra__facultad {
     display: none;
   }
-  .nav__numero {
-    display: none;
-  }
   .nav__enlace {
-    padding: 6px 9px;
+    padding: 7px 10px;
     font-size: 11.5px;
-    gap: 4px;
-  }
-  .nav__badge {
-    display: none;
   }
 }
 

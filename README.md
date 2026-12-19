@@ -53,3 +53,8 @@ python -m http.server 8000
 
 - **Representación Estudiantil de Construcción:** Johana Andrea · WhatsApp `(+57) 319 358 4740` · Instagram [@construccionunal](https://www.instagram.com/construccionunal/)
 - **Desarrollo y Diseño Web:** Santiago Escobar Arias · Representante de Sistemas UNAL · WhatsApp `(+57) 312 377 2091` · `saescobara@unal.edu.co` · Instagram [@s_escobar__](https://www.instagram.com/s_escobar__/)
+
+## Herramientas (herramientas.html)
+
+¿Coroné?, Calculadora PAPA, Unir PDF e Imagen ⇄ PDF, portadas de Sistemas con el estilo de Construcción. Estilos en css/herramientas.css. Cada una carga su código al abrirse (js/herramientas/cargar.js). Unir PDF e Imagen ⇄ PDF usan pdf-lib y pdf.js ya empaquetados en js/herramientas/dist/; si cambias algo en js/herramientas/fuente/, regenera con 
+ode js/herramientas/build.mjs (instrucciones en el archivo).

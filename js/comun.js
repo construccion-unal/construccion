@@ -94,8 +94,18 @@ const PAGINAS = [
     icono: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/></svg>'
   },
   {
-    id: 'info',
+    id: 'herramientas',
     numero: '06',
+    texto: 'Herramientas',
+    tituloCompleto: 'Caja de Herramientas',
+    url: 'herramientas.html',
+    cota: '+12.25m',
+    badge: null,
+    icono: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3.5 17.2a1.8 1.8 0 0 0 2.6 2.6l5.8-5.8a4 4 0 0 0 5.1-5.4l-2.4 2.4-2.1-.5-.5-2.1z"/></svg>'
+  },
+  {
+    id: 'info',
+    numero: '07',
     texto: 'Información',
     tituloCompleto: 'Información General y Trámites',
     url: 'info.html',
@@ -151,10 +161,7 @@ function pintarBarra() {
             const esActivo = p.id === actual;
             return `
               <a class="nav__enlace ${esActivo ? 'is-activo' : ''}" href="${p.url}" ${esActivo ? 'aria-current="page"' : ''} data-id="${p.id}" data-cota="${p.cota}" data-titulo="${p.tituloCompleto}">
-                <span class="nav__numero">${p.numero}</span>
-                <span class="nav__icono">${p.icono}</span>
                 <span class="nav__texto">${p.texto}</span>
-                ${p.badge ? `<span class="nav__badge">${p.badge}</span>` : ''}
                 <span class="nav__burbuja" aria-hidden="true"></span>
               </a>`;
           }).join('')}
